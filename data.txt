@@ -1,0 +1,3 @@
+Belajar Python adalah langkah pertama dalam proyek DevOps.
+Program ini membaca file teks dan menghitung jumlah kata.
+Git Docker dan Terraform digunakan pada tahap berikutnya.
